@@ -7,6 +7,7 @@ _Last updated: 2026-11-24_
 ## 🟡 Medium
 - [ ] **Matcher in a Web Worker** — keep mosaic building off the main thread for 200-row grids; less urgent once the rotating pool caps the match size. `[feature]`
 - [ ] **Direct Photos export helper** — script using `osxphotos` to export an album straight into `library/`. `[feature]`
+- [ ] **Weekly Usage Statistics** — weekly count of people other than me who use the web app; ideally who, how and when as well. `[feature]` 🤖 2026-12-03
 
 ## 🟢 Low / Nice to have
 - [ ] **Native `.saver` bundle** — Swift/ScreenSaver.framework port for smoother playback. `[idea]`
