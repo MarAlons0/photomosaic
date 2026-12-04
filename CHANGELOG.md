@@ -4,6 +4,10 @@ All notable changes to Photomosaic are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/);
 this project adheres to [Semantic Versioning](https://semver.org/) per `VERSIONING.md`.
 
+## [0.12.0] – 2026-12-03
+### Added
+- Browser: the Project Dashboard's usage counter (`USAGE.md`, protocol v1) in `js/usage.js`: one anonymous hit per page load, sent with `navigator.sendBeacon`. No cookies, no IP address, and nothing about the photos. `?f=<name>` marks a personal link and `?me=1` stops a browser from reporting; both leave the address bar once stored. The intro screen says visits are counted anonymously.
+
 ## [0.11.3] – 2026-11-24
 ### Changed
 - **Browser version online moved to its own address:** https://photomosaic.looking4nature.com/ (a `CNAME` file tells GitHub Pages to serve it there). The old address, https://maralons0.github.io/photomosaic/, redirects to it. Safari keeps one bookmark icon per host, and 7 Fichas shares the old host, so each app now gets its own icon. Because it's a new site, slider settings saved in the browser start fresh once.

@@ -7,12 +7,12 @@ _Last updated: 2026-11-24_
 ## 🟡 Medium
 - [ ] **Matcher in a Web Worker** — keep mosaic building off the main thread for 200-row grids; less urgent once the rotating pool caps the match size. `[feature]`
 - [ ] **Direct Photos export helper** — script using `osxphotos` to export an album straight into `library/`. `[feature]`
-- [ ] **Weekly Usage Statistics** — weekly count of people other than me who use the web app; ideally who, how and when as well. `[feature]` 🤖 2026-12-03
 
 ## 🟢 Low / Nice to have
 - [ ] **Native `.saver` bundle** — Swift/ScreenSaver.framework port for smoother playback. `[idea]`
 
 ## ✅ Shipped
+- [x] **Weekly Usage Statistics** — the browser version reports visits to the Project Dashboard's usage counter (`USAGE.md`) — v0.12.0
 - [x] **Own host** — online version at photomosaic.looking4nature.com; see [docs/own-host.md](docs/own-host.md) — v0.11.3
 - [x] **Mac app** — native macOS app reading Apple Photos, shares the Apple TV code; see [docs/mac.md](docs/mac.md) — v0.10.0
 - [x] **Favicon kit** — standard kit at the site root per `FAVICON.md` — v0.9.3
