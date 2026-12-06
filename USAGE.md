@@ -111,6 +111,11 @@ route change.
 3. Open the app once with `?me=1` on each of your devices. Then open it in a private window
    with `?f=test`, check that the dashboard's Usage section shows "Test", and close the
    window.
+4. Optional: to count a feature apart, give the project `"usage_features"`: a label and the
+   pages that stand for it, each with what it means. For Domino Coach:
+   `[{"label": "Play with friends", "pages": {"/domino-advisor/friends/create": "created",
+   "/domino-advisor/friends/join": "joined"}}]`. The app reports those paths itself, still one
+   hit per page load (Domino Coach reports a room's first visit that way).
 
 ## What the dashboard shows
 
@@ -123,6 +128,8 @@ comparison:
 - Devices and browsers: per browser, not per hit.
 - Top pages.
 - Where visits came from: referrer hosts other than the app's own.
+- Features (`usage_features`): how often each was done, by whom (named people, then
+  "someone else"), and the total the week before.
 
 Crawlers (a `bot` browser) are left out of every count and only noted.
 
