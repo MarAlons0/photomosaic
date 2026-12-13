@@ -63,7 +63,7 @@ done
 if ! xcodebuild -project "$WORK/src/tvos/PhotomosaicTV.xcodeproj" -scheme PhotomosaicTV -configuration Release \
      -destination "id=$DEVICE" -derivedDataPath "$WORK/dd" \
      -allowProvisioningUpdates -allowProvisioningDeviceRegistration build > "$WORK/build.log" 2>&1; then
-  for m in "${moved[@]}"; do mv "$WORK/old-profiles/$m" "$PROFILES/"; done   # put the old one back
+  for m in ${moved[@]+"${moved[@]}"}; do mv "$WORK/old-profiles/$m" "$PROFILES/"; done   # put the old one back
   log "Build failed — is Xcode still signed in to your Apple ID? Details: $WORK/build.log"
   if grep -q "No Accounts" "$WORK/build.log"; then
     notify "Xcode is signed out of your Apple ID. Sign in (Xcode → Settings → Apple Accounts), then run tvos/reinstall.sh."
